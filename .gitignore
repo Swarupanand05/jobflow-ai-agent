@@ -1,0 +1,24 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+
+# Personal data & local state
+data/jobs.db
+data/profile.json
+data/base_resume.docx
+data/verified_companies.json
+data/fresh_batch_drafts.json
+data/inbox/
+data/agent.lock
+
+# Generated outputs & logs
+output/
+*.eml
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/

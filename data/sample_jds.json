@@ -1,0 +1,38 @@
+[
+  {
+    "source": "sample",
+    "title": "Junior .NET Developer (Fresher)",
+    "company": "Sahyadri FinTech Solutions",
+    "location": "Pune, Maharashtra (Hybrid)",
+    "work_mode": "hybrid",
+    "job_type": "fresher",
+    "compensation": "5.5 LPA",
+    "url": "https://example.com/jobs/sahyadri-dotnet-fresher",
+    "recruiter_email": "careers@sahyadrifintech.example.com",
+    "jd_text": "We are hiring a Junior .NET Developer (2025/2026 fresher, 0-1 years experience) for our Pune (Hinjewadi) hybrid team (3 days office, 2 days WFH).\n\nPackage: 5.5 LPA CTC.\n\nRequired Skills:\n- Strong fundamentals in C#, OOP concepts, SOLID principles, and LINQ.\n- Hands-on project experience with ASP.NET Core Web API and Entity Framework Core.\n- Good knowledge of SQL Server (joins, subqueries, stored procedures, indexing, normalization).\n- Familiarity with Git, Postman, Swagger, and RESTful API design.\n- Nice to have: JWT authentication, Unit Testing (xUnit/NUnit), basic Azure or Docker.\n\nTo apply, send your updated resume to careers@sahyadrifintech.example.com."
+  },
+  {
+    "source": "sample",
+    "title": "C# & SQL Backend Intern",
+    "company": "Deccan Cloud Systems",
+    "location": "Remote (Work From Home - India)",
+    "work_mode": "remote",
+    "job_type": "intern",
+    "compensation": "Rs 25,000/month stipend + PPO",
+    "url": "https://example.com/jobs/deccan-csharp-sql-intern",
+    "recruiter_email": "talent@deccancloud.example.com",
+    "jd_text": "6-month Software Engineering Internship (Remote / Work From Home) with Pre-Placement Offer (PPO) opportunity for top performers.\n\nStipend: Rs 25,000/month during internship. PPO package: 6.5 - 8 LPA.\n\nResponsibilities & Requirements:\n- Assist backend team in building and maintaining ASP.NET Core Web APIs in C#.\n- Write and optimize SQL Server queries, views, and stored procedures.\n- Debug issues, write clean code, and participate in code reviews using Git.\n- Must be a final-year student or 2026 graduate with projects in .NET and SQL.\n- Share your resume at talent@deccancloud.example.com."
+  },
+  {
+    "source": "sample",
+    "title": "Senior .NET Architect",
+    "company": "Legacy Corp",
+    "location": "Bengaluru",
+    "work_mode": "onsite",
+    "job_type": "experienced",
+    "compensation": "35 LPA",
+    "url": "https://example.com/jobs/legacy-senior-architect",
+    "recruiter_email": "hr@legacycorp.example.com",
+    "jd_text": "Looking for a Senior .NET Architect with 8+ years of experience leading microservices teams in Bengaluru onsite."
+  }
+]

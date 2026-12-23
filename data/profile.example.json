@@ -1,0 +1,57 @@
+{
+  "name": "Your Full Name",
+  "email": "your.email@gmail.com",
+  "phone": "+91-XXXXXXXXXX",
+  "location": "Pune / Mumbai, India",
+  "linkedin": "https://linkedin.com/in/your-profile",
+  "github": "https://github.com/your-username",
+  "headline": ".NET & SQL Fresher | C# | ASP.NET Core | Entity Framework Core",
+  "summary": "Computer Science graduate with hands-on project experience building RESTful APIs and web applications using C#, ASP.NET Core, Entity Framework Core, and SQL Server. Seeking a .NET Developer fresher or internship role to contribute to scalable backend systems.",
+  "education": [
+    {
+      "degree": "B.E. / B.Tech in Computer Engineering",
+      "institution": "Your College / University",
+      "year": "2026",
+      "score": "CGPA: 8.2/10"
+    }
+  ],
+  "skills_by_category": {
+    "Languages": ["C#", "SQL", "HTML", "CSS", "JavaScript"],
+    "Frameworks": ["ASP.NET Core", "ASP.NET MVC", "Web API", "Entity Framework Core", "LINQ"],
+    "Databases": ["SQL Server", "T-SQL", "MySQL"],
+    "Tools & Practices": ["Git", "GitHub", "Visual Studio", "Postman", "Swagger", "REST APIs", "OOP"]
+  },
+  "projects": [
+    {
+      "name": "Employee & Payroll Management Web API",
+      "tech": ["C#", "ASP.NET Core Web API", "EF Core", "SQL Server", "JWT"],
+      "bullets": [
+        "Built RESTful CRUD APIs using ASP.NET Core and Entity Framework Core with layered architecture (Controller-Service-Repository).",
+        "Designed normalized SQL Server schema with stored procedures, joins, and indexes for fast payroll queries.",
+        "Added JWT authentication, role-based authorization, and Swagger API documentation."
+      ]
+    },
+    {
+      "name": "Order Inventory Tracking System",
+      "tech": ["C#", "ASP.NET MVC", "SQL Server", "ADO.NET", "Bootstrap"],
+      "bullets": [
+        "Developed web portal for tracking orders, stock thresholds, and supplier records using ASP.NET MVC and ADO.NET.",
+        "Wrote parameterized SQL queries and views for daily sales summaries and low-stock reporting."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Intern (Optional — remove if none)",
+      "company": "Company Name",
+      "duration": "May 2025 – Jul 2025",
+      "bullets": [
+        "Assisted in bug fixes and unit testing for internal ASP.NET Core APIs.",
+        "Optimized SQL SELECT queries using proper indexing and reduced report query execution time."
+      ]
+    }
+  ],
+  "certifications": [
+    "Microsoft Learn: Foundational C# with Microsoft (replace with your real certs)"
+  ]
+}
